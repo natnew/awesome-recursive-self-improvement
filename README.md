@@ -143,6 +143,7 @@ Improvement that lands in durable memory: trajectories, workflows, and principle
 - [EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle](https://arxiv.org/abs/2510.16079) (arXiv 2025) - Closes the loop between offline distillation of strategic principles and online interaction in which agents retrieve and reinforce them.
 - [Rethinking Continual Experience Internalization for Self-Evolving LLM Agents](https://arxiv.org/abs/2606.04703) (arXiv 2026) - Analyses why repeated experience-internalisation cycles destabilise agents and proposes principle-level experience with step-wise injection and off-policy distillation.
 - [Sample-Efficient Learning from Agent Experience](https://arxiv.org/abs/2607.21051) (arXiv 2026) - Distils trial-and-error interaction histories into model weights without requiring further environment interactions.
+- [Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair](https://arxiv.org/abs/2605.30105) (ICSE 2027) [[code](https://github.com/iSEngLab/Learn-from-Repair-Experience)] - Distils vulnerability-repair trajectories into a quality-scored experience bank that is updated and reused across later repair episodes.
 
 ## Self-Generated Data and Self-Rewarding Models
 
@@ -251,6 +252,7 @@ Benchmarks and evaluations that measure whether improvement loops actually impro
 - [ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery](https://openreview.net/forum?id=6z4YKr0GK6) (ICLR 2025) [[code](https://github.com/OSU-NLP-Group/ScienceAgentBench)] - Benchmarks language agents on code-driven tasks in data-driven scientific discovery.
 - [AIRS-Bench: a Suite of Tasks for Frontier AI Research Science Agents](https://arxiv.org/abs/2602.06855) (arXiv 2026) - Measures whether agents can handle the research lifecycle through idea generation, experiment analysis, and iterative refinement tasks.
 - [AutoDataBench: Can Agents Write the Data That Feeds the Self-Improvement Loop?](https://arxiv.org/abs/2609.35025) (arXiv 2026) [[code](https://github.com/StarDewXXX/AutoDataBench)] - Evaluates whether agents can author new executable training tasks for a target model, scoring deliveries on validity, novelty, difficulty, and behavioural coverage rather than downstream training outcomes.
+- [RSI-Bench](https://github.com/sunghunkwag/rsi-bench) - Provides an open-source six-axis framework for evaluating self-modifying systems, including goal-specific output verification and replayable evaluation evidence.
 
 ## Safety, Governance, and Limits
 
