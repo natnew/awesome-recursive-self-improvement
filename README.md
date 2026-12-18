@@ -233,6 +233,7 @@ Self-improvement loops grounded in visual, simulated, or embodied environments.
 - [SIMA 2: A Generalist Embodied Agent for Virtual Worlds](https://arxiv.org/abs/2512.04797) (arXiv 2025) - Pairs a Gemini reasoning core with self-generated tasks and rewards so an embodied agent can learn new skills in new 3D worlds without human demonstrations.
 - [Automating the Design of Embodied Agent Architectures](https://jianzhou0420.github.io/src/works/AgentCanvas/paper.html) (arXiv 2026) [[code](https://github.com/jianzhou0420/AgentCanvas)] - Introduces AgentCanvas and KDLoop for searching embodied agent architectures as editable typed graphs through coding-agent proposal, critique, experimentation, and distillation.
 - [Program-Verified Self-Evolution for Vision-Language Models](https://arxiv.org/abs/2609.33855) (arXiv 2026) [[code](https://github.com/ahmedheakl/VQS)] - Trains a vision-language model over repeated cycles on questions that fixed programs generate and answer from its own verified structured parses of unlabelled images, replacing majority-vote and model-judge labels.
+- [MORSE: Optimizing Streaming Memory Design via Open-World Auto-Research](https://arxiv.org/abs/2611.30011) (arXiv 2026) - An LLM editor revises the memory harness of a frozen video-language model by diagnosing recurring failures and searching papers, model cards, and code, keeping only revisions that pass held-out validation.
 
 ## Frameworks and Implementations
 
