@@ -243,6 +243,7 @@ Maintained open-source software for building self-improvement loops. Research co
 - [OpenEvolve](https://github.com/codelion/openevolve) - Open-source evolutionary coding agent that iteratively improves programs using LLM-proposed mutations and automated evaluation.
 - [EvoAgentX](https://github.com/EvoAgentX/EvoAgentX) - Open-source platform for generating, executing, and evolutionarily optimising agent workflows.
 - [Gear](https://github.com/rsi-gear/gear) - Open-source framework that optimises agent prompts, tools, and workflows from execution traces and benchmark feedback, keeping versioned harness candidates across rounds.
+- [Spiral](https://github.com/krautdawg/spiral-self-improvement-loops) - Agent skill that analyses a repository and ranks up to five self-improvement loops worth building, each with a regression test, a separate judge and human approval.
 
 ## Evaluation, Verification, and Benchmarks
 
