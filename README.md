@@ -144,6 +144,7 @@ Improvement that lands in durable memory: trajectories, workflows, and principle
 - [Rethinking Continual Experience Internalization for Self-Evolving LLM Agents](https://arxiv.org/abs/2606.04703) (arXiv 2026) - Analyses why repeated experience-internalisation cycles destabilise agents and proposes principle-level experience with step-wise injection and off-policy distillation.
 - [Sample-Efficient Learning from Agent Experience](https://arxiv.org/abs/2607.21051) (arXiv 2026) - Distils trial-and-error interaction histories into model weights without requiring further environment interactions.
 - [Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair](https://arxiv.org/abs/2605.30105) (ICSE 2027) [[code](https://github.com/iSEngLab/Learn-from-Repair-Experience)] - Distils vulnerability-repair trajectories into a quality-scored experience bank that is updated and reused across later repair episodes.
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) (arXiv 2026) - Distils separate user-agent trajectories into lessons and assigns each to a user-agent pair, user, agent, or global memory scope according to whom it benefits and what it may disclose.
 
 ## Self-Generated Data and Self-Rewarding Models
 
